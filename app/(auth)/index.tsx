@@ -77,6 +77,8 @@ const signin = () => {
             disabled={isPending}
           />
 
+          <CButton text="Forgot password?" onPress={() => router.push("./forgot-password")} />
+
           <Paragraph
             mt={"2"}
             fontWeight={"500"}

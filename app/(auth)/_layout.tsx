@@ -11,6 +11,7 @@ export default function AppLayout() {
   // This layout can be deferred because it's not the root layout.
   return (
     <Stack>
+      <Stack.Screen name="forgot-password" options={{ ...screenOptionsWithHeader, title: "Reset password" }} />
       <Stack.Screen name="index" options={{ headerShown: false }} />
       <Stack.Screen
         name="verify"
